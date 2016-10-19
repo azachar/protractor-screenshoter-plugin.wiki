@@ -19,6 +19,8 @@ Sorted by stars as of October 14th, 2016.
 
   :-1: unmaintained at the moment
 
+  :-1: no tests
+
 * https://github.com/jintoppy/protractor-html-screenshot-reporter (54 stars, 55 forks, MIT licence)
 
   An npm module and grunt plugin which generates your Protractor test reports in HTML with screenshots
@@ -30,11 +32,15 @@ Sorted by stars as of October 14th, 2016.
 
   :-1: No support for forked browsers
 
+  :-1: no tests
+
 * https://github.com/mlison/protractor-jasmine2-screenshot-reporter (49 stars, 56 forks,  unknown licence)
 
   will capture a screenshot after each executed test case and store the results in a HTML report. Supports jasmine2.
 
   :+1: capable to capture forked browsers.
+
+  :+1: tests
 
   :-1: doesn't capture logs
 
@@ -47,6 +53,7 @@ Sorted by stars as of October 14th, 2016.
   Integrates protractor and webdriver to let tests take and compare screenshots at different sizes.
 
   :collision: The name is misleading, it doesn't do any reporting as one would expect.
+  :+1: tests
 
 * https://github.com/bcole/protractor-angular-screenshot-reporter (4 stars, 55 forks, MIT licence)
 
@@ -60,6 +67,8 @@ Sorted by stars as of October 14th, 2016.
 
   :-1: doens't provide your browsers console logs, only protractor one (a bit useless)
 
+  :-1: no tests
+
 * https://github.com/KrekkieD/protractor-snapshot (5 stars, 9 forks, unknow licence)
 
   Protractor screenshot and html snapshot utility. Create HTML snapshots and screenshots from anywhere in your end-to-end tests.
@@ -67,6 +76,8 @@ Sorted by stars as of October 14th, 2016.
   :+1: create html snapshot besides screenshot
 
   :+1: can create screenshots with multiple resolutions
+
+  :+1: tests
 
   :boom: Do it yourself!
 
@@ -79,6 +90,8 @@ Sorted by stars as of October 14th, 2016.
   :boom: Do it your self.
 
   :-1: It makes screenshots on demand, no reporting no analytics.
+
+  :-1: no tests
 
 
 * https://egghead.io/lessons/angularjs-automated-screenshots-of-your-e2e-protractor-tests
