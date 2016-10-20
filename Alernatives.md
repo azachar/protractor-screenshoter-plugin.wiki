@@ -73,9 +73,13 @@ Sorted by stars as of October 14th, 2016.
   Utilities for Protractor with jasmine2 [Screenshot, Browser Console log and more]
   
   👍 Can create screenshots for each expect
+
   👍 Can fail if there are too many logs in your browser console
+
   👎 Doesn't support multiple browsers
+
   👎 Has no tests coverage
+
   👎 The reporter did not work out of box when I tried it.
 
 * https://github.com/KrekkieD/protractor-snapshot (5 stars, 9 forks, unknow licence)
