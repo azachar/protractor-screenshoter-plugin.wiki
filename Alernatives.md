@@ -69,6 +69,15 @@ Sorted by stars as of October 14th, 2016.
 
   :-1: no tests
 
+* https://github.com/abhishekswain/jasmine2-protractor-utils (10 stars, 4 forks, MIT licence)
+  Utilities for Protractor with jasmine2 [Screenshot, Browser Console log and more]
+  
+  👍 Can create screenshots for each expect
+  👍 Can fail if there are too many logs in your browser console
+  👎 Doesn't support multiple browsers
+  👎 Has no tests coverage
+  👎 The reporter did not work out of box when I tried it.
+
 * https://github.com/KrekkieD/protractor-snapshot (5 stars, 9 forks, unknow licence)
 
   Protractor screenshot and html snapshot utility. Create HTML snapshots and screenshots from anywhere in your end-to-end tests.
