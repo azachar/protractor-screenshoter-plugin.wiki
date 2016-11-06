@@ -1,0 +1,1 @@
+The page was moved to https://github.com/azachar/protractor-screenshoter-plugin/wiki/Protractor-Screenshots-Alernatives
