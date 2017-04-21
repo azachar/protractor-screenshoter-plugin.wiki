@@ -115,6 +115,20 @@ Sorted by stars as of October 14th, 2016.
 
   :-1: need to manually add a code into your tests, no reporting nor analytics.
 
+* https://github.com/Evilweed/protractor-beautiful-reporter (2 stars, 0 forks, MIT licence)
+
+  An npm module and which generates your Protractor test reports in HTML (angular) with screenshots, durations, browser logs, and stack trace.
+
+  :+1: angular base html reporter
+
+  :+1: screenshot reporter will generate JSON and PNG files for each test.
+
+  :+1: provides browser console logs, test durations
+
+  :-1: no support for forked browser instances
+
+  :-1: no tests
+
 * https://github.com/excenter/protractor-screenshots-on-demand ( 1 star, 0 forks, unknown licence)
 
   Take screenshots in protractor with a simple command
