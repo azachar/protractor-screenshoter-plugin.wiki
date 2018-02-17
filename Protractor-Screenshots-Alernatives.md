@@ -2,8 +2,12 @@
 * https://github.com/azachar/protractor-screenshoter-plugin (MIT licence, disclaimer: I am the author)
 
   A brand new jasmine2 protractor plugin that captures for each browser instance a screenshot and console logs. The snapshot is made optionally for each expect or spec. Plugins comes with a beautiful angular based analytics tool to visually check and fix tests results.
-  
+
   :+1: Can create screenshots for each **expect**
+
+  :+1: Can create HTML snapshots for the whole page for each **expect**
+
+  :+1: Can create dump (like a DB dump) for each **expect**
 
   :+1: Can fail if there are too many logs in your browser console
 
@@ -12,7 +16,9 @@
   :+1: Has tests coverage
 
   :+1: Comes with an [Angular based HTML reporter](https://github.com/azachar/screenshoter-report-analyzer)
-  
+
+  :+1: Integrates with CI servers (Travis, GitLab, CircleCI)
+
   :-1: Created just recently, so it is still a bit unknown
 
 # Alternatives
@@ -90,7 +96,7 @@ Sorted by stars as of October 14th, 2016.
 * https://github.com/abhishekswain/jasmine2-protractor-utils (10 stars, 4 forks, MIT licence)
 
   Utilities for Protractor with jasmine2 [Screenshot, Browser Console log and more]
-  
+
   :+1: Can create screenshots for each expect
 
   :+1: Can fail if there are too many logs in your browser console
